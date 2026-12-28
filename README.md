@@ -1,21 +1,21 @@
 # C++ and Competitive Programming
 
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
-![Codeforces](https://img.shields.io/badge/Codeforces-19_problems-1F8ACB?logo=codeforces&logoColor=white)
+![Codeforces](https://img.shields.io/badge/Codeforces-13_problems-1F8ACB?logo=codeforces&logoColor=white)
 ![CSES](https://img.shields.io/badge/CSES-17_problems-2E7D32)
 ![LeetCode](https://img.shields.io/badge/LeetCode-14_problems-FFA116?logo=leetcode&logoColor=white)
 ![Last commit](https://img.shields.io/github/last-commit/AzimImtiaz/.cpp)
 
-I'm **Abdul Azim Imtiaz**, from Electrical and Electronic Engineering (EEE) at CUET. This repository follows my C++ from first programs to data structures and algorithms.
+I'm **Abdul Azim Imtiaz**, from Electrical and Electronic Engineering (EEE) at CUET. This repository collects C++ practice programs, documented solutions to competitive programming problems, and reusable algorithm templates.
 
 | Part | What it contains |
 |---|---|
-| [Problem set](#problem-index) | 50 documented C++17 solutions to Codeforces, CSES and LeetCode problems, from beginner to intermediate |
+| [Problem set](#problem-index) | 44 documented C++17 solutions to Codeforces, CSES and LeetCode problems, from beginner to intermediate |
 | [Algorithms](#reusable-algorithms) | Four reusable, tested header-only templates |
 | [Tests](tests) | Official samples, extra edge cases and a one-command test runner |
 | [Fundamentals](Fundamentals) | My early practice programs from January to March 2025, kept as I wrote them |
 
-> **How the problem set was made:** the solutions, algorithm templates and tests were written with AI assistance (Claude) as a study set. They are tested locally, and no online-judge verdicts, ratings or contest results are claimed. The programs in `Fundamentals` are my own early practice.
+Solutions are tested locally against official samples and edge cases. No online-judge verdicts, ratings or contest results are claimed.
 
 ## Problem index
 
@@ -38,12 +38,6 @@ Every file states the problem in brief, explains the approach, and gives time an
 | 1300 | [4C - Registration system](https://codeforces.com/problemset/problem/4/C) | Hashing, Strings | [C++](Codeforces/1300/4C_Registration_System.cpp) |
 | 1300 | [230B - T-primes](https://codeforces.com/problemset/problem/230/B) | Number Theory, Sieve of Eratosthenes | [C++](Codeforces/1300/230B_T_primes.cpp) |
 | 1300 | [1538C - Number of Pairs](https://codeforces.com/problemset/problem/1538/C) | Sorting, Two Pointers | [C++](Codeforces/1300/1538C_Number_of_Pairs.cpp) |
-| 1400 | [277A - Learning Languages](https://codeforces.com/problemset/problem/277/A) | Disjoint Set Union, Connected Components | [C++](Codeforces/1400/277A_Learning_Languages.cpp) |
-| 1400 | [279B - Books](https://codeforces.com/problemset/problem/279/B) | Two Pointers, Sliding Window | [C++](Codeforces/1400/279B_Books.cpp) |
-| 1400 | [1201C - Maximum Median](https://codeforces.com/problemset/problem/1201/C) | Binary Search on the Answer, Sorting, Greedy | [C++](Codeforces/1400/1201C_Maximum_Median.cpp) |
-| 1500 | [455A - Boredom](https://codeforces.com/problemset/problem/455/A) | Dynamic Programming, Counting | [C++](Codeforces/1500/455A_Boredom.cpp) |
-| 1500 | [580C - Kefa and Park](https://codeforces.com/problemset/problem/580/C) | Trees, DFS | [C++](Codeforces/1500/580C_Kefa_and_Park.cpp) |
-| 1700 | [339D - Xenia and Bit Operations](https://codeforces.com/problemset/problem/339/D) | Segment Tree, Bit Manipulation | [C++](Codeforces/1700/339D_Xenia_and_Bit_Operations.cpp) |
 
 ### CSES Problem Set
 
@@ -93,20 +87,20 @@ Every file states the problem in brief, explains the approach, and gives time an
 | Implementation | 71A, 1352A |
 | Arrays and strings | 71A, 580A, LC 3, LC 49, LC 56, LC 238 |
 | Sorting and searching | 706B, 1538C, CSES 1090, CSES 1629, LC 56 |
-| Binary search | 706B, 1201C, LC 33 |
-| Two pointers and sliding window | 279B, 1006C, 1538C, CSES 1090, LC 3, LC 15, LC 19 |
+| Binary search | 706B, LC 33 |
+| Two pointers and sliding window | 1006C, 1538C, CSES 1090, LC 3, LC 15, LC 19 |
 | Hashing and maps | 4C, 1520D, CSES 1661, LC 49, LC 146 |
 | Recursion and backtracking | 1829D, CSES 1624, LC 39 |
 | Mathematics and number theory | 230B, 1374B, CSES 1095 |
-| Greedy | 1201C, 1374C, CSES 1090, CSES 1629 |
+| Greedy | 1374C, CSES 1090, CSES 1629 |
 | Stack and queue | CSES 1645, LC 102 |
 | Linked lists | LC 19, LC 146, LC 206 |
-| Trees | 580C, CSES 1131, CSES 1674, LC 98, LC 102 |
-| BFS and DFS | 580C, 1829E, CSES 1131, CSES 1667, CSES 1668, LC 994 |
+| Trees | CSES 1131, CSES 1674, LC 98, LC 102 |
+| BFS and DFS | 1829E, CSES 1131, CSES 1667, CSES 1668, LC 994 |
 | Shortest paths, MST and topological sort | CSES 1671, CSES 1675, CSES 1679 |
-| Disjoint set union | 277A, CSES 1675 |
-| Segment, Fenwick and prefix trees | 339D, CSES 1648, LC 208 |
-| Dynamic programming | 455A, 580A, CSES 1158, CSES 1634, CSES 1639 |
+| Disjoint set union | CSES 1675 |
+| Fenwick and prefix trees | CSES 1648, LC 208 |
+| Dynamic programming | 580A, CSES 1158, CSES 1634, CSES 1639 |
 
 ## Difficulty distribution
 
@@ -118,9 +112,6 @@ Every file states the problem in brief, explains the approach, and gives time an
 | Codeforces | 1100 | 2 |
 | Codeforces | 1200 | 2 |
 | Codeforces | 1300 | 3 |
-| Codeforces | 1400 | 3 |
-| Codeforces | 1500 | 2 |
-| Codeforces | 1700 | 1 |
 | LeetCode | Easy | 1 |
 | LeetCode | Medium | 13 |
 | CSES | No official ratings | 17 |
@@ -159,7 +150,7 @@ LeetCode files contain only the class each problem asks for, so their tests are 
 
 ```text
 .
-├── Codeforces/      grouped by rating, 800 to 1700
+├── Codeforces/      grouped by rating, 800 to 1300
 ├── CSES/            grouped by CSES section
 ├── LeetCode/        grouped by topic
 ├── Algorithms/      reusable templates
@@ -172,8 +163,8 @@ LeetCode files contain only the class each problem asks for, so their tests are 
 ## Roadmap
 
 - [ ] Submit the solutions to each judge and link the accepted submissions
-- [ ] Lazy segment trees and sparse tables
+- [ ] Segment trees and sparse tables
 - [ ] Strongly connected components and lowest common ancestor
 - [ ] Bitmask, digit and tree DP
 - [ ] String algorithms: KMP, Z-function and hashing
-- [ ] Codeforces problems rated 1600 to 1900
+- [ ] Codeforces problems rated 1400 to 1600
