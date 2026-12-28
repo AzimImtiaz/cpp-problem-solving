@@ -1,21 +1,21 @@
-# C++ Journey
+# C++ problem solving
 
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
-![Codeforces](https://img.shields.io/badge/Codeforces-19_problems-1F8ACB?logo=codeforces&logoColor=white)
-![CSES](https://img.shields.io/badge/CSES-21_problems-2E7D32)
-![LeetCode](https://img.shields.io/badge/LeetCode-20_problems-FFA116?logo=leetcode&logoColor=white)
-![Last commit](https://img.shields.io/github/last-commit/AzimImtiaz/.cpp)
+![Codeforces](https://img.shields.io/badge/Codeforces-19_solutions-1F8ACB?logo=codeforces&logoColor=white)
+![CSES](https://img.shields.io/badge/CSES-21_solutions-2E7D32)
+![LeetCode](https://img.shields.io/badge/LeetCode-20_solutions-FFA116?logo=leetcode&logoColor=white)
+![Tests](https://github.com/AzimImtiaz/cpp-problem-solving/actions/workflows/tests.yml/badge.svg)
 
-I'm **Abdul Azim Imtiaz**, from Electrical and Electronic Engineering (EEE) at CUET. This repository collects C++ practice programs, documented solutions to competitive programming problems, and reusable algorithm templates.
+Documented solutions to 60 competitive programming problems, reusable algorithm templates, and my first C++ programs. Browse by [platform](#problem-index) or by [topic](#problems-by-topic).
 
 | Part | What it contains |
 |---|---|
 | [Problem set](#problem-index) | 60 documented C++17 solutions to Codeforces, CSES and LeetCode problems, from beginner to intermediate |
 | [Algorithms](#reusable-algorithms) | Four reusable, tested header-only templates |
 | [Tests](tests) | Official samples, extra edge cases and a one-command test runner |
-| [Fundamentals](Fundamentals) | My early practice programs from January to March 2025, kept as I wrote them |
+| [Fundamentals](Fundamentals) | My early practice programs from January to March 2025, nearly unchanged |
 
-Solutions are tested locally against official samples and edge cases. No online-judge verdicts, ratings or contest results are claimed.
+The solutions, templates and tests were written in December 2026. They pass the official samples and extra edge cases here, but have not been submitted to the judges, so no verdicts, ratings or contest results are claimed.
 
 ## Problem index
 
@@ -96,27 +96,29 @@ Every file states the problem in brief, explains the approach, and gives time an
 | Medium | [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Arrays, Prefix Products | [C++](LeetCode/Arrays/0238_Product_of_Array_Except_Self.cpp) |
 | Medium | [994. Rotting Oranges](https://leetcode.com/problems/rotting-oranges/) | Grid Graphs, Multi-Source BFS | [C++](LeetCode/Graphs/0994_Rotting_Oranges.cpp) |
 
-## Topic coverage
+## Problems by topic
+
+Plain numbers are Codeforces problems, LC is LeetCode.
 
 | Topic | Problems |
 |---|---|
-| Implementation | 71A, 231A, 263A, 282A, 1352A, CSES 1068 |
-| Arrays and strings | 71A, 112A, 339A, 580A, CSES 1069, CSES 1083, CSES 1094, LC 1, LC 3, LC 49, LC 56, LC 121, LC 238 |
-| Sorting and searching | 339A, 706B, 1538C, CSES 1090, CSES 1629, LC 56 |
-| Binary search | 706B, LC 33, LC 704 |
-| Two pointers and sliding window | 1006C, 1538C, CSES 1090, LC 3, LC 15, LC 19 |
-| Hashing and maps | 4C, 1520D, CSES 1661, LC 1, LC 49, LC 146 |
-| Recursion and backtracking | 1829D, CSES 1624, LC 39, LC 104 |
-| Mathematics and number theory | 4A, 230B, 1374B, CSES 1083, CSES 1095 |
-| Greedy | 1374C, CSES 1090, CSES 1094, CSES 1629, LC 121 |
-| Stack and queue | CSES 1645, LC 20, LC 102 |
-| Linked lists | LC 19, LC 21, LC 146, LC 206 |
-| Trees | CSES 1131, CSES 1674, LC 98, LC 102, LC 104 |
-| BFS and DFS | 1829E, CSES 1131, CSES 1667, CSES 1668, LC 994 |
-| Shortest paths, MST and topological sort | CSES 1671, CSES 1675, CSES 1679 |
-| Disjoint set union | CSES 1675 |
-| Fenwick and prefix trees | CSES 1648, LC 208 |
-| Dynamic programming | 580A, CSES 1158, CSES 1634, CSES 1639 |
+| Implementation | [71A](Codeforces/800/71A_Way_Too_Long_Words.cpp), [231A](Codeforces/800/231A_Team.cpp), [263A](Codeforces/800/263A_Beautiful_Matrix.cpp), [282A](Codeforces/800/282A_Bit_Plus_Plus.cpp), [1352A](Codeforces/800/1352A_Sum_of_Round_Numbers.cpp), [CSES 1068](CSES/Introductory_Problems/1068_Weird_Algorithm.cpp) |
+| Arrays and strings | [71A](Codeforces/800/71A_Way_Too_Long_Words.cpp), [112A](Codeforces/800/112A_Petya_and_Strings.cpp), [339A](Codeforces/800/339A_Helpful_Maths.cpp), [580A](Codeforces/900/580A_Kefa_and_First_Steps.cpp), [CSES 1069](CSES/Introductory_Problems/1069_Repetitions.cpp), [CSES 1083](CSES/Introductory_Problems/1083_Missing_Number.cpp), [CSES 1094](CSES/Introductory_Problems/1094_Increasing_Array.cpp), [LC 1](LeetCode/Arrays/0001_Two_Sum.cpp), [LC 3](LeetCode/Strings/0003_Longest_Substring_Without_Repeating_Characters.cpp), [LC 49](LeetCode/Strings/0049_Group_Anagrams.cpp), [LC 56](LeetCode/Arrays/0056_Merge_Intervals.cpp), [LC 121](LeetCode/Arrays/0121_Best_Time_to_Buy_and_Sell_Stock.cpp), [LC 238](LeetCode/Arrays/0238_Product_of_Array_Except_Self.cpp) |
+| Sorting and searching | [339A](Codeforces/800/339A_Helpful_Maths.cpp), [706B](Codeforces/1100/706B_Interesting_Drink.cpp), [1538C](Codeforces/1300/1538C_Number_of_Pairs.cpp), [CSES 1090](CSES/Sorting_and_Searching/1090_Ferris_Wheel.cpp), [CSES 1629](CSES/Sorting_and_Searching/1629_Movie_Festival.cpp), [LC 56](LeetCode/Arrays/0056_Merge_Intervals.cpp) |
+| Binary search | [706B](Codeforces/1100/706B_Interesting_Drink.cpp), [LC 33](LeetCode/Binary_Search/0033_Search_in_Rotated_Sorted_Array.cpp), [LC 704](LeetCode/Binary_Search/0704_Binary_Search.cpp) |
+| Two pointers and sliding window | [1006C](Codeforces/1200/1006C_Three_Parts_of_the_Array.cpp), [1538C](Codeforces/1300/1538C_Number_of_Pairs.cpp), [CSES 1090](CSES/Sorting_and_Searching/1090_Ferris_Wheel.cpp), [LC 3](LeetCode/Strings/0003_Longest_Substring_Without_Repeating_Characters.cpp), [LC 15](LeetCode/Arrays/0015_3Sum.cpp), [LC 19](LeetCode/Linked_List/0019_Remove_Nth_Node_From_End_of_List.cpp) |
+| Hashing and maps | [4C](Codeforces/1300/4C_Registration_System.cpp), [1520D](Codeforces/1200/1520D_Same_Differences.cpp), [CSES 1661](CSES/Sorting_and_Searching/1661_Subarray_Sums_II.cpp), [LC 1](LeetCode/Arrays/0001_Two_Sum.cpp), [LC 49](LeetCode/Strings/0049_Group_Anagrams.cpp), [LC 146](LeetCode/Design/0146_LRU_Cache.cpp) |
+| Recursion and backtracking | [1829D](Codeforces/1000/1829D_Gold_Rush.cpp), [CSES 1624](CSES/Introductory_Problems/1624_Chessboard_and_Queens.cpp), [LC 39](LeetCode/Backtracking/0039_Combination_Sum.cpp), [LC 104](LeetCode/Trees/0104_Maximum_Depth_of_Binary_Tree.cpp) |
+| Mathematics and number theory | [4A](Codeforces/800/4A_Watermelon.cpp), [230B](Codeforces/1300/230B_T_primes.cpp), [1374B](Codeforces/900/1374B_Multiply_by_2_Divide_by_6.cpp), [CSES 1083](CSES/Introductory_Problems/1083_Missing_Number.cpp), [CSES 1095](CSES/Mathematics/1095_Exponentiation.cpp) |
+| Greedy | [1374C](Codeforces/1000/1374C_Move_Brackets.cpp), [CSES 1090](CSES/Sorting_and_Searching/1090_Ferris_Wheel.cpp), [CSES 1094](CSES/Introductory_Problems/1094_Increasing_Array.cpp), [CSES 1629](CSES/Sorting_and_Searching/1629_Movie_Festival.cpp), [LC 121](LeetCode/Arrays/0121_Best_Time_to_Buy_and_Sell_Stock.cpp) |
+| Stack and queue | [CSES 1645](CSES/Sorting_and_Searching/1645_Nearest_Smaller_Values.cpp), [LC 20](LeetCode/Strings/0020_Valid_Parentheses.cpp), [LC 102](LeetCode/Trees/0102_Binary_Tree_Level_Order_Traversal.cpp) |
+| Linked lists | [LC 19](LeetCode/Linked_List/0019_Remove_Nth_Node_From_End_of_List.cpp), [LC 21](LeetCode/Linked_List/0021_Merge_Two_Sorted_Lists.cpp), [LC 146](LeetCode/Design/0146_LRU_Cache.cpp), [LC 206](LeetCode/Linked_List/0206_Reverse_Linked_List.cpp) |
+| Trees | [CSES 1131](CSES/Tree_Algorithms/1131_Tree_Diameter.cpp), [CSES 1674](CSES/Tree_Algorithms/1674_Subordinates.cpp), [LC 98](LeetCode/Trees/0098_Validate_Binary_Search_Tree.cpp), [LC 102](LeetCode/Trees/0102_Binary_Tree_Level_Order_Traversal.cpp), [LC 104](LeetCode/Trees/0104_Maximum_Depth_of_Binary_Tree.cpp) |
+| BFS and DFS | [1829E](Codeforces/1100/1829E_The_Lakes.cpp), [CSES 1131](CSES/Tree_Algorithms/1131_Tree_Diameter.cpp), [CSES 1667](CSES/Graph_Algorithms/1667_Message_Route.cpp), [CSES 1668](CSES/Graph_Algorithms/1668_Building_Teams.cpp), [LC 994](LeetCode/Graphs/0994_Rotting_Oranges.cpp) |
+| Shortest paths, MST and topological sort | [CSES 1671](CSES/Graph_Algorithms/1671_Shortest_Routes_I.cpp), [CSES 1675](CSES/Graph_Algorithms/1675_Road_Reparation.cpp), [CSES 1679](CSES/Graph_Algorithms/1679_Course_Schedule.cpp) |
+| Disjoint set union | [CSES 1675](CSES/Graph_Algorithms/1675_Road_Reparation.cpp) |
+| Fenwick and prefix trees | [CSES 1648](CSES/Range_Queries/1648_Dynamic_Range_Sum_Queries.cpp), [LC 208](LeetCode/Design/0208_Implement_Trie.cpp) |
+| Dynamic programming | [580A](Codeforces/900/580A_Kefa_and_First_Steps.cpp), [CSES 1158](CSES/Dynamic_Programming/1158_Book_Shop.cpp), [CSES 1634](CSES/Dynamic_Programming/1634_Minimizing_Coins.cpp), [CSES 1639](CSES/Dynamic_Programming/1639_Edit_Distance.cpp) |
 
 ## Difficulty distribution
 
@@ -184,3 +186,7 @@ LeetCode files contain only the class each problem asks for, so their tests are 
 - [ ] Bitmask, digit and tree DP
 - [ ] String algorithms: KMP, Z-function and hashing
 - [ ] Codeforces problems rated 1400 to 1600
+
+## License
+
+[MIT](LICENSE)
