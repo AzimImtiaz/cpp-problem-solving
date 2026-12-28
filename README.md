@@ -1,16 +1,16 @@
 # C++ and Competitive Programming
 
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
-![Codeforces](https://img.shields.io/badge/Codeforces-13_problems-1F8ACB?logo=codeforces&logoColor=white)
-![CSES](https://img.shields.io/badge/CSES-17_problems-2E7D32)
-![LeetCode](https://img.shields.io/badge/LeetCode-14_problems-FFA116?logo=leetcode&logoColor=white)
+![Codeforces](https://img.shields.io/badge/Codeforces-19_problems-1F8ACB?logo=codeforces&logoColor=white)
+![CSES](https://img.shields.io/badge/CSES-21_problems-2E7D32)
+![LeetCode](https://img.shields.io/badge/LeetCode-20_problems-FFA116?logo=leetcode&logoColor=white)
 ![Last commit](https://img.shields.io/github/last-commit/AzimImtiaz/.cpp)
 
 I'm **Abdul Azim Imtiaz**, from Electrical and Electronic Engineering (EEE) at CUET. This repository collects C++ practice programs, documented solutions to competitive programming problems, and reusable algorithm templates.
 
 | Part | What it contains |
 |---|---|
-| [Problem set](#problem-index) | 44 documented C++17 solutions to Codeforces, CSES and LeetCode problems, from beginner to intermediate |
+| [Problem set](#problem-index) | 60 documented C++17 solutions to Codeforces, CSES and LeetCode problems, from beginner to intermediate |
 | [Algorithms](#reusable-algorithms) | Four reusable, tested header-only templates |
 | [Tests](tests) | Official samples, extra edge cases and a one-command test runner |
 | [Fundamentals](Fundamentals) | My early practice programs from January to March 2025, kept as I wrote them |
@@ -25,7 +25,13 @@ Every file states the problem in brief, explains the approach, and gives time an
 
 | Rating | Problem | Topics | Solution |
 |:---:|---|---|:---:|
+| 800 | [4A - Watermelon](https://codeforces.com/problemset/problem/4/A) | Math | [C++](Codeforces/800/4A_Watermelon.cpp) |
 | 800 | [71A - Way Too Long Words](https://codeforces.com/problemset/problem/71/A) | Strings, Implementation | [C++](Codeforces/800/71A_Way_Too_Long_Words.cpp) |
+| 800 | [112A - Petya and Strings](https://codeforces.com/problemset/problem/112/A) | Strings | [C++](Codeforces/800/112A_Petya_and_Strings.cpp) |
+| 800 | [231A - Team](https://codeforces.com/problemset/problem/231/A) | Implementation | [C++](Codeforces/800/231A_Team.cpp) |
+| 800 | [263A - Beautiful Matrix](https://codeforces.com/problemset/problem/263/A) | Implementation, Matrix | [C++](Codeforces/800/263A_Beautiful_Matrix.cpp) |
+| 800 | [282A - Bit++](https://codeforces.com/problemset/problem/282/A) | Implementation, Strings | [C++](Codeforces/800/282A_Bit_Plus_Plus.cpp) |
+| 800 | [339A - Helpful Maths](https://codeforces.com/problemset/problem/339/A) | Strings, Sorting | [C++](Codeforces/800/339A_Helpful_Maths.cpp) |
 | 800 | [1352A - Sum of Round Numbers](https://codeforces.com/problemset/problem/1352/A) | Implementation, Math | [C++](Codeforces/800/1352A_Sum_of_Round_Numbers.cpp) |
 | 900 | [580A - Kefa and First Steps](https://codeforces.com/problemset/problem/580/A) | Arrays, Dynamic Programming | [C++](Codeforces/900/580A_Kefa_and_First_Steps.cpp) |
 | 900 | [1374B - Multiply by 2, divide by 6](https://codeforces.com/problemset/problem/1374/B) | Number Theory | [C++](Codeforces/900/1374B_Multiply_by_2_Divide_by_6.cpp) |
@@ -43,6 +49,10 @@ Every file states the problem in brief, explains the approach, and gives time an
 
 | Section | Problem | Topics | Solution |
 |---|---|---|:---:|
+| Introductory Problems | [1068 - Weird Algorithm](https://cses.fi/problemset/task/1068) | Simulation | [C++](CSES/Introductory_Problems/1068_Weird_Algorithm.cpp) |
+| Introductory Problems | [1069 - Repetitions](https://cses.fi/problemset/task/1069) | Strings | [C++](CSES/Introductory_Problems/1069_Repetitions.cpp) |
+| Introductory Problems | [1083 - Missing Number](https://cses.fi/problemset/task/1083) | Math, Arrays | [C++](CSES/Introductory_Problems/1083_Missing_Number.cpp) |
+| Introductory Problems | [1094 - Increasing Array](https://cses.fi/problemset/task/1094) | Arrays, Greedy | [C++](CSES/Introductory_Problems/1094_Increasing_Array.cpp) |
 | Introductory Problems | [1624 - Chessboard and Queens](https://cses.fi/problemset/task/1624) | Recursion, Backtracking | [C++](CSES/Introductory_Problems/1624_Chessboard_and_Queens.cpp) |
 | Sorting and Searching | [1090 - Ferris Wheel](https://cses.fi/problemset/task/1090) | Sorting, Two Pointers, Greedy | [C++](CSES/Sorting_and_Searching/1090_Ferris_Wheel.cpp) |
 | Sorting and Searching | [1629 - Movie Festival](https://cses.fi/problemset/task/1629) | Greedy, Sorting, Interval Scheduling | [C++](CSES/Sorting_and_Searching/1629_Movie_Festival.cpp) |
@@ -65,7 +75,13 @@ Every file states the problem in brief, explains the approach, and gives time an
 
 | Difficulty | Problem | Topics | Solution |
 |:---:|---|---|:---:|
+| Easy | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Arrays, Hashing | [C++](LeetCode/Arrays/0001_Two_Sum.cpp) |
+| Easy | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Strings, Stack | [C++](LeetCode/Strings/0020_Valid_Parentheses.cpp) |
+| Easy | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Linked Lists | [C++](LeetCode/Linked_List/0021_Merge_Two_Sorted_Lists.cpp) |
+| Easy | [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Trees, Recursion, DFS | [C++](LeetCode/Trees/0104_Maximum_Depth_of_Binary_Tree.cpp) |
+| Easy | [121. Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Arrays, Greedy | [C++](LeetCode/Arrays/0121_Best_Time_to_Buy_and_Sell_Stock.cpp) |
 | Easy | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Linked Lists | [C++](LeetCode/Linked_List/0206_Reverse_Linked_List.cpp) |
+| Easy | [704. Binary Search](https://leetcode.com/problems/binary-search/) | Binary Search | [C++](LeetCode/Binary_Search/0704_Binary_Search.cpp) |
 | Medium | [3. Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Strings, Sliding Window | [C++](LeetCode/Strings/0003_Longest_Substring_Without_Repeating_Characters.cpp) |
 | Medium | [15. 3Sum](https://leetcode.com/problems/3sum/) | Arrays, Sorting, Two Pointers | [C++](LeetCode/Arrays/0015_3Sum.cpp) |
 | Medium | [19. Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Linked Lists, Two Pointers | [C++](LeetCode/Linked_List/0019_Remove_Nth_Node_From_End_of_List.cpp) |
@@ -84,18 +100,18 @@ Every file states the problem in brief, explains the approach, and gives time an
 
 | Topic | Problems |
 |---|---|
-| Implementation | 71A, 1352A |
-| Arrays and strings | 71A, 580A, LC 3, LC 49, LC 56, LC 238 |
-| Sorting and searching | 706B, 1538C, CSES 1090, CSES 1629, LC 56 |
-| Binary search | 706B, LC 33 |
+| Implementation | 71A, 231A, 263A, 282A, 1352A, CSES 1068 |
+| Arrays and strings | 71A, 112A, 339A, 580A, CSES 1069, CSES 1083, CSES 1094, LC 1, LC 3, LC 49, LC 56, LC 121, LC 238 |
+| Sorting and searching | 339A, 706B, 1538C, CSES 1090, CSES 1629, LC 56 |
+| Binary search | 706B, LC 33, LC 704 |
 | Two pointers and sliding window | 1006C, 1538C, CSES 1090, LC 3, LC 15, LC 19 |
-| Hashing and maps | 4C, 1520D, CSES 1661, LC 49, LC 146 |
-| Recursion and backtracking | 1829D, CSES 1624, LC 39 |
-| Mathematics and number theory | 230B, 1374B, CSES 1095 |
-| Greedy | 1374C, CSES 1090, CSES 1629 |
-| Stack and queue | CSES 1645, LC 102 |
-| Linked lists | LC 19, LC 146, LC 206 |
-| Trees | CSES 1131, CSES 1674, LC 98, LC 102 |
+| Hashing and maps | 4C, 1520D, CSES 1661, LC 1, LC 49, LC 146 |
+| Recursion and backtracking | 1829D, CSES 1624, LC 39, LC 104 |
+| Mathematics and number theory | 4A, 230B, 1374B, CSES 1083, CSES 1095 |
+| Greedy | 1374C, CSES 1090, CSES 1094, CSES 1629, LC 121 |
+| Stack and queue | CSES 1645, LC 20, LC 102 |
+| Linked lists | LC 19, LC 21, LC 146, LC 206 |
+| Trees | CSES 1131, CSES 1674, LC 98, LC 102, LC 104 |
 | BFS and DFS | 1829E, CSES 1131, CSES 1667, CSES 1668, LC 994 |
 | Shortest paths, MST and topological sort | CSES 1671, CSES 1675, CSES 1679 |
 | Disjoint set union | CSES 1675 |
@@ -106,15 +122,15 @@ Every file states the problem in brief, explains the approach, and gives time an
 
 | Platform | Level | Problems |
 |---|---|:---:|
-| Codeforces | 800 | 2 |
+| Codeforces | 800 | 8 |
 | Codeforces | 900 | 2 |
 | Codeforces | 1000 | 2 |
 | Codeforces | 1100 | 2 |
 | Codeforces | 1200 | 2 |
 | Codeforces | 1300 | 3 |
-| LeetCode | Easy | 1 |
+| LeetCode | Easy | 7 |
 | LeetCode | Medium | 13 |
-| CSES | No official ratings | 17 |
+| CSES | No official ratings | 21 |
 
 Codeforces ratings and LeetCode difficulty levels are the ones each platform listed in December 2026.
 
