@@ -1,4 +1,4 @@
-# C++ and Competitive Programming
+# C++ Journey
 
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)
 ![Codeforces](https://img.shields.io/badge/Codeforces-19_problems-1F8ACB?logo=codeforces&logoColor=white)
